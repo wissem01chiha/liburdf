@@ -29,14 +29,13 @@
 #include "urdf.h"
 
 int main(int argc, char** argv) {
-
-    loguru::g_preamble_date = false;
-    loguru::g_preamble_time = false;
-    loguru::g_preamble_uptime = false;
-    loguru::g_preamble_thread = false;
-    loguru::g_preamble_file = false;
-    loguru::g_preamble_verbose = false;
-    loguru::set_fatal_handler(nullptr);
+  loguru::g_preamble_date = false;
+  loguru::g_preamble_time = false;
+  loguru::g_preamble_uptime = false;
+  loguru::g_preamble_thread = false;
+  loguru::g_preamble_file = false;
+  loguru::g_preamble_verbose = false;
+  loguru::set_fatal_handler(nullptr);
 
   // TiXmlDocument robot_model_xml;
   //  robot_model_xml.LoadFile(argv[1]);
