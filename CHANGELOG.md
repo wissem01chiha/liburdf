@@ -8,7 +8,7 @@ Changelog
 - Added urdf script as an entry point for versioing and help information
 - Added regression test suite suppot for cli scripts using [nihtest](https://nih.at/nihtest/nihtest.conf.html) tool 
 - Added LIBURDF_BUILD_REGRESS_TESTS cmake option 
-- Added regresion Ci support
+- Added regresion github action CI support
 
 #### CHANGES (25-10-2026)
 
