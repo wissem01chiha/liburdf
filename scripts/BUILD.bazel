@@ -13,8 +13,8 @@ cc_binary(
 )
 
 cc_binary(
-    name = "urdf_check",
-    srcs = ["src/urdf_check.cc"],
+    name = "check_urdf",
+    srcs = ["src/check_urdf.cc"],
     deps = [
         "//:urdf",
         "//:cxxopts"
