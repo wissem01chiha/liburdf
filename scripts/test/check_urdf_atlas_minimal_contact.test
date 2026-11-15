@@ -1,0 +1,27 @@
+program check_urdf
+return 0
+arguments --file atlas_minimal_contact.urdf
+file atlas_minimal_contact.urdf atlas_minimal_contact.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: atlas_minimal_contact.urdf
+end-of-inline-data

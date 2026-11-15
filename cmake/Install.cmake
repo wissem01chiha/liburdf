@@ -55,7 +55,7 @@ install(FILES
 
 # Install project scripts, could we do better ?
 if(LIBURDF_BUILD_SCRIPTS)
-    install(TARGETS urdf_parse urdf_to_graphiz
+    install(TARGETS check_urdf urdf_to_graphiz urdf
         RUNTIME DESTINATION bin
     )
 endif()

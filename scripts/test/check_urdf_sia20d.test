@@ -1,0 +1,11 @@
+program check_urdf
+return 0
+arguments --file sia20d.urdf
+file sia20d.urdf sia20d.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: sia20d.urdf
+end-of-inline-data

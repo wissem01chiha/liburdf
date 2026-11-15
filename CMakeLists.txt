@@ -19,9 +19,10 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_CXX_EXTENSIONS OFF)
 
 option(LIBURDF_BUILD_SHARED   "Build shared library" OFF)
-option(LIBURDF_BUILD_TESTS    "Enable building Cxx tests" ON)
-option(LIBURDF_BUILD_SCRIPTS  "Enable building Cxx scripts" ON)
-option(LIBURDF_BUILD_EXAMPLES "Enable building Cxx examples" ON)
+option(LIBURDF_BUILD_TESTS    "Enable building tests" ON)
+option(LIBURDF_BUILD_SCRIPTS  "Enable building scripts" ON)
+option(LIBURDF_BUILD_REGRESS_TESTS "Enable building regression tests" OFF)
+option(LIBURDF_BUILD_EXAMPLES "Enable building examples" ON)
 option(LIBURDF_BUILD_PYTHON3  "Enable building Python3 binaries" OFF)
 option(LIBURDF_BUILD_LUA      "Enable building Lua binaries" ON)
 

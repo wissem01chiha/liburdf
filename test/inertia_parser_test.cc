@@ -37,8 +37,8 @@ TEST(InertiaParserTest, ParseInertialPoseTest) {
   tinyxml2::XMLDocument doc;
   ASSERT_EQ(doc.Parse(xmlString), tinyxml2::XML_SUCCESS);
   const tinyxml2::XMLElement* element = doc.FirstChildElement("robot")
-                                      ->FirstChildElement("link")
-                                      ->FirstChildElement("inertial");
+                                            ->FirstChildElement("link")
+                                            ->FirstChildElement("inertial");
 
   InertiaParser ip;
   ASSERT_EQ(ip.parse(element), 0);

@@ -1,0 +1,12 @@
+program check_urdf
+return 0
+arguments --file spot.urdf
+file spot.urdf spot.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Parsing Model joints ...
+| failed converting string to double: invalid stod argument
+| Model parsed successfully
+| Model parsed successfully: spot.urdf
+end-of-inline-data

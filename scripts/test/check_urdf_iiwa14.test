@@ -1,0 +1,11 @@
+program check_urdf
+return 0
+arguments --file iiwa14.urdf
+file iiwa14.urdf iiwa14.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: iiwa14.urdf
+end-of-inline-data

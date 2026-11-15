@@ -1,6 +1,15 @@
 Changelog
 =========
 
+#### CHANGES (15-11-2026)
+
+- Major command line interafce scripts improvements and fixes 
+- Removed urdf_parse script and replace it with clean urdf_check one
+- Added urdf script as an entry point for versioing and help information
+- Added regression test suite suppot for cli scripts using [nihtest](https://nih.at/nihtest/nihtest.conf.html) tool 
+- Added LIBURDF_BUILD_REGRESS_TESTS cmake option 
+- Added regresion Ci support
+
 #### CHANGES (25-10-2026)
 
   - liburdf version 0.1.2 release

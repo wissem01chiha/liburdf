@@ -1,0 +1,23 @@
+program check_urdf
+return 0
+arguments --file atlas_convex_hull.urdf
+file atlas_convex_hull.urdf atlas_convex_hull.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Attempt to set sphere radius to a non-positive value: 0.000000
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: atlas_convex_hull.urdf
+end-of-inline-data

@@ -1,0 +1,6 @@
+program check_urdf
+return 1
+arguments --file 
+stderr
+| Option 'file' is missing an argument
+end-of-inline-data

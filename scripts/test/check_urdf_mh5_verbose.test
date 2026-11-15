@@ -1,0 +1,49 @@
+program check_urdf
+return 0
+arguments --file mh5.urdf -v
+file mh5.urdf mh5.urdf
+stdout
+Model :[motoman_mh5, links: [Link : [base_link, Visual = [Material : [ name=blue, color=Color RGBA : [0, 0, 1, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 1, 1.32679e-06], Geometry = Mesh file: [package://visual/MH5_BASE_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_BASE_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 1, 1.32679e-06]]]Link : [link_s, Visual = [Material : [ name=silver, color=Color RGBA : [0.8, 0.8, 0.8, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1], Geometry = Mesh file: [package://visual/MH5_S_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_S_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1]]]Link : [link_l, Visual = [Material : [ name=blue, color=Color RGBA : [0, 0, 0, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1], Geometry = Mesh file: [package://visual/MH5_L_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_L_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1]]]Link : [link_u, Visual = [Material : [ name=blue, color=Color RGBA : [0, 0, 0, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1], Geometry = Mesh file: [package://visual/MH5_U_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_U_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1]]]Link : [link_r, Visual = [Material : [ name=silver, color=Color RGBA : [0, 0, 0, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1], Geometry = Mesh file: [package://visual/MH5_R_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_R_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1]]]Link : [link_b, Visual = [Material : [ name=blue, color=Color RGBA : [0, 0, 0, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1], Geometry = Mesh file: [package://visual/MH5_B_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_B_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1]]]Link : [link_t, Visual = [Material : [ name=silver, color=Color RGBA : [0, 0, 0, 1], texture file=, density=1 ], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1], Geometry = Mesh file: [package://visual/MH5_T_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]]], Collision = [Geometry = Mesh file: [package://collision/MH5_T_AXIS.stl]
+Mesh scale XYZ : [1, 1, 1]
+Mesh color : [Color RGBA : [0, 0, 0, 1]], Origin = pose xyz-xyzw = [0, 0, 0, 0, 0, 0, 1]]], Joint : joint_s [Type: 1, Axis: (0, 0, 1), Parent Links: [base_link], Child Links: [link_s], , , , , Limits : [lower=-2.9671, upper=2.9671, effort=100, velocity=2.96], Transformations: [pose xyz-xyzw = [0, 0, 0.199, 0, 0, 0, 1]]
+Joint : joint_l [Type: 1, Axis: (0, 1, 0), Parent Links: [link_s], Child Links: [link_l], , , , , Limits : [lower=-1.1345, upper=2.618, effort=100, velocity=2.96], Transformations: [pose xyz-xyzw = [0.088, 0, 0.131, 0, 0, 0, 1]]
+Joint : joint_u [Type: 1, Axis: (0, -1, 0), Parent Links: [link_l], Child Links: [link_u], , , , , Limits : [lower=-1.0122, upper=3.2218, effort=100, velocity=2.96], Transformations: [pose xyz-xyzw = [0, 0, 0.31, 0, 0, 0, 1]]
+Joint : joint_r [Type: 1, Axis: (-1, 0, 0), Parent Links: [link_u], Child Links: [link_r], , , , , Limits : [lower=-3.3161, upper=3.3161, effort=100, velocity=3.48], Transformations: [pose xyz-xyzw = [0.0715, 0, 0.0399, 0, 0, 0, 1]]
+Joint : joint_b [Type: 1, Axis: (0, -1, 0), Parent Links: [link_r], Child Links: [link_b], , , , , Limits : [lower=-2.1817, upper=2.1817, effort=100, velocity=3.48], Transformations: [pose xyz-xyzw = [0.2335, 0, 0, 0, 0, 0, 1]]
+Joint : joint_t [Type: 1, Axis: (-1, 0, 0), Parent Links: [link_b], Child Links: [link_t], , , , , Limits : [lower=-6.2831, upper=6.2831, effort=100, velocity=6.97], Transformations: [pose xyz-xyzw = [0.0865, 0, 0, 0, 0, 0, 1]]
+]
+
+end-of-inline-data
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: mh5.urdf
+end-of-inline-data
