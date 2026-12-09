@@ -7,6 +7,7 @@
 [![Sanitizer](https://github.com/wissem01chiha/liburdf/actions/workflows/sanitizer.yml/badge.svg)](https://github.com/wissem01chiha/liburdf/actions/workflows/sanitizer.yml)
 [![Regress](https://github.com/wissem01chiha/liburdf/actions/workflows/regress.yml/badge.svg)](https://github.com/wissem01chiha/liburdf/actions/workflows/regress.yml)
 [![pre-commit.ci status](https://results.pre-commit.ci/badge/github/wissem01chiha/liburdf/main.svg)](https://results.pre-commit.ci/latest/github/wissem01chiha/liburdf/main)
+![Coverity Scan](https://img.shields.io/coverity/scan/33434)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/7d15d9ad72f94c8883b5ea6dd9d40177)](https://app.codacy.com/gh/wissem01chiha/liburdf/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 ![GitHub License](https://img.shields.io/github/license/wissem01chiha/liburdf)
 ![GitHub last commit](https://img.shields.io/github/last-commit/wissem01chiha/liburdf)
