@@ -13,9 +13,15 @@ int CameraParser::parse(const tinyxml2::XMLElement* xml) {
   }
   const char* name = ParserBase<Camera>::getNameOf(xml);
   const char* ur_str = xml->Attribute("update_rate");
-  double d_ur;
-  str2double(ur_str, d_ur);
-  p_->setUpdateRate(d_ur);
+
+  if (ur_str == nullptr) {
+    LOG_F(WARNING, "CameraParser::parse() missing update_rate attribute");
+  } else {
+    double d_ur;
+    str2double(ur_str, d_ur);
+    p_->setUpdateRate(d_ur);
+  }
+
   const tinyxml2::XMLElement* parent_xml = xml->FirstChildElement("parent");
   if (parent_xml) {
   }

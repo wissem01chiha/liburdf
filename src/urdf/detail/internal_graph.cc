@@ -81,7 +81,8 @@ std::vector<std::string> InternalGraph::getChildLinkNames(
 std::vector<std::string> InternalGraph::getParentLinkNames(
     std::shared_ptr<Link> link) {
   std::vector<std::string> plkn;
-  std::vector<std::shared_ptr<Link>> plk = this->getParentLinks(std::move(link));
+  std::vector<std::shared_ptr<Link>> plk =
+      this->getParentLinks(std::move(link));
 #ifdef USE_OPENMP
 #pragma omp parallel
   for (const auto plkiter : plk) {
