@@ -98,7 +98,7 @@ int JointParser::parse(const tinyxml2::XMLElement* xml) {
     jl->setVelocity((*data)["velocity"]);
     jl->setUpper((*data)["upper"]);
     jl->setLower((*data)["lower"]);
-    p_->setLimits(jl);
+    p_->setLimits(std::move(jl));
   }
 
   const tinyxml2::XMLElement* dynamics_xml = xml->FirstChildElement("dynamics");

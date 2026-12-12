@@ -9,7 +9,7 @@ InternalGraph::InternalGraph(Model m) { this->m_ = std::make_shared<Model>(m); }
 
 InternalGraph::InternalGraph(std::shared_ptr<Model> m) {
   if (m) {
-    this->m_ = m;
+    this->m_ = std::move(m);
   }
 }
 
@@ -71,7 +71,7 @@ std::vector<std::string> InternalGraph::getChildLinkNames(
     clkn.push_back(clkiter->getName());
   }
 #else
-  for (const auto clkiter : clk) {
+  for (const auto& clkiter : clk) {
     clkn.push_back(clkiter->getName());
   }
 #endif
@@ -81,7 +81,7 @@ std::vector<std::string> InternalGraph::getChildLinkNames(
 std::vector<std::string> InternalGraph::getParentLinkNames(
     std::shared_ptr<Link> link) {
   std::vector<std::string> plkn;
-  std::vector<std::shared_ptr<Link>> plk = this->getParentLinks(link);
+  std::vector<std::shared_ptr<Link>> plk = this->getParentLinks(std::move(link));
 #ifdef USE_OPENMP
 #pragma omp parallel
   for (const auto plkiter : plk) {
@@ -98,7 +98,7 @@ std::vector<std::string> InternalGraph::getParentLinkNames(
 std::string InternalGraph::toString(std::shared_ptr<Link> link) {
   std::string graph = "digraph G {\n";
   graph += "node [shape=box];\n";
-  std::vector<std::string> lkns = this->getChildLinkNames(link);
+  std::vector<std::string> lkns = this->getChildLinkNames(std::move(link));
 
   for (const auto& lkn : lkns) {
     graph += lkn;

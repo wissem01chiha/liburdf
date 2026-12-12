@@ -60,7 +60,7 @@ void Model::setLink(std::shared_ptr<Link> link) {
 
 void Model::setLink(std::vector<std::shared_ptr<Link>> link) {
   if (!link.empty()) {
-    links = link;
+    links = std::move(link);
   }
 }
 

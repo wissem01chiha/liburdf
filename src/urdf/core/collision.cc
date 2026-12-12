@@ -30,7 +30,7 @@ std::string Collision::toString() const {
 
 void Collision::setGeometry(std::shared_ptr<GeometryBase> geo) {
   if (geo) {
-    geometry = geo;
+    geometry = std::move(geo);
   }
 }
 
@@ -40,7 +40,7 @@ std::shared_ptr<GeometryBase> Collision::getGeometry() const {
 
 void Collision::setOrigin(std::shared_ptr<Pose> o_) {
   if (o_) {
-    origin = o_;
+    origin = std::move(o_);
   }
 }
 

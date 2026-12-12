@@ -138,7 +138,7 @@ void Link::setVisualOrigin(std::shared_ptr<Pose> o) {
     if (visuals.empty()) {
       addVisual(std::make_shared<Visual>());
     }
-    visuals.front()->setOrigin(o);
+    visuals.front()->setOrigin(std::move(o));
   }
 }
 
