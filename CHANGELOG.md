@@ -1,6 +1,23 @@
 Changelog
 =========
 
+#### CHANGES (19-12-2026)
+
+- Added build shared library support for bazel based build closing [issues/59](https://github.com/wissem01chiha/liburdf/issues/59)
+- Fix Uninitialized scalar field in version default constructor [issues/70](https://github.com/wissem01chiha/liburdf/issues/70)
+- Fix all perfoemance related issues [issues/68](https://github.com/wissem01chiha/liburdf/issues/68) giving variable copied when it could be moved in coverity scan
+- Added fuzzing testing support using LLVM libFuzzer in [fuzz](/fuzz/) directory 
+- Fixed a stack-buffer-overflow [issues/75](https://github.com/wissem01chiha/liburdf/issues/75) in str2array utils function
+   
+#### CHANGES (15-11-2026)
+
+- Major command line interafce scripts improvements and fixes 
+- Removed urdf_parse script and replace it with clean urdf_check one
+- Added urdf script as an entry point for versioing and help information
+- Added regression test suite suppot for cli scripts using [nihtest](https://nih.at/nihtest/nihtest.conf.html) tool 
+- Added LIBURDF_BUILD_REGRESS_TESTS cmake option 
+- Added regresion github action CI support
+
 #### CHANGES (25-10-2026)
 
   - liburdf version 0.1.2 release

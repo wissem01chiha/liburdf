@@ -19,7 +19,9 @@ int MeshParser::parse(const tinyxml2::XMLElement* xml) {
   double s[3] = {0.0, 0.0, 0.0};
 
   if (scale_str) {
-    str2array(scale_str, s);
+    if (!str2array(scale_str, s, (size_t)3)) {
+      return -1;
+    };
     p_->setScale(s[0], s[1], s[2]);
   }
 

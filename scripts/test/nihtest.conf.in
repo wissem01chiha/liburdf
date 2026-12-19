@@ -1,0 +1,9 @@
+[settings]
+test-input-directories = @CMAKE_CURRENT_SOURCE_DIR@/test
+    @CMAKE_CURRENT_SOURCE_DIR@/test/assets
+program-directories = @PROJECT_BINARY_DIR@/scripts
+default-program = urdf
+print-results = failed
+
+[suite]
+tests = *.test

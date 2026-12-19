@@ -1,0 +1,7 @@
+# check that urdf --version call return version tag
+program urdf
+return 0
+arguments --version
+stdout
+0.1.2
+end-of-inline-data

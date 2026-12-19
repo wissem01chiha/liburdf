@@ -5,7 +5,7 @@
 
 #include "utility/string_utils.h"
 
-Version::Version() {}
+Version::Version() : major_(1), minor_(0) {}
 
 Version::Version(const char* attr) {
   if (attr == nullptr) {

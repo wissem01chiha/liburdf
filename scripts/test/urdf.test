@@ -1,0 +1,16 @@
+program urdf
+return 0
+arguments --help
+stdout
+library command line utility
+
+Usage:
+  urdf [OPTION...]
+
+  -h, --help     Print help
+      --version  Print version
+
+Commands:
+  check_urdf <model.urdf>
+  urdf_to_graphviz <model.urdf>
+end-of-inline-data

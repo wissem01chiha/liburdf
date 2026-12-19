@@ -1,0 +1,11 @@
+program check_urdf
+return 0
+arguments --file mh5.urdf
+file mh5.urdf mh5.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: mh5.urdf
+end-of-inline-data

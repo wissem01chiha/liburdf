@@ -24,7 +24,7 @@ bool Visual::isA(const char* name) const {
 
 void Visual::setOrigin(std::shared_ptr<Pose> o) {
   if (o) {
-    origin = o;
+    origin = std::move(o);
   }
 }
 
@@ -61,7 +61,7 @@ const char* Visual::getTypename() { return "visual"; }
 
 void Visual::setMaterial(std::shared_ptr<Material> mat) {
   if (mat) {
-    material = mat;
+    material = std::move(mat);
   }
 }
 

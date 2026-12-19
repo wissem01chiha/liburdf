@@ -5,13 +5,17 @@
 #include <loguru/loguru.hpp>
 #include <sstream>
 
-void str2array(const char* str, double* arr) {
+bool str2array(const char* str, double* arr, size_t count) {
+  if (!str || !arr) return false;
   std::istringstream stream(str);
-  int index = 0;
+  size_t index = 0;
   double val;
-  while (stream >> val) {
+  while (index < count && (stream >> val)) {
     arr[index++] = val;
   }
+  if (index != count) return false;
+  stream >> std::ws;
+  return stream.eof();
 }
 
 void str2double(const char* in, double& num_) {
@@ -34,7 +38,7 @@ void split(const std::string& str, std::vector<std::string>& split_result,
 }
 
 int sscanf_w(const char* buffer, const char* format, char* out,
-             size_t outSize) {
+             [[maybe_unused]] size_t outSize) {
 #ifdef _MSC_VER
   return sscanf_s(buffer, format, out, outSize);
 #else

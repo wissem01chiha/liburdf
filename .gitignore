@@ -13,3 +13,5 @@ Gemfile.lock
 _site/
 
 install/
+scripts/regress.ps1
+build-fuzz

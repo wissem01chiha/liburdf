@@ -1,0 +1,44 @@
+name: Regress
+
+on:
+  push:
+  pull_request:
+
+env:
+  BUILD_TYPE: Debug
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Install build dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y build-essential clang 
+
+    - name: Install nihtest 
+      run: |
+        pip install nihtest   
+
+    - name: Configure CMake
+      run: |
+        export CC=gcc
+        export CXX=g++
+        cmake -B ${{ github.workspace }}/build \
+              -DCMAKE_BUILD_TYPE=${{env.BUILD_TYPE}} \
+              -DLIBURDF_ENABLE_TESTING_COVERAGE=OFF \
+              -DLIBURDF_BUILD_REGRESS_TESTS=ON \
+              -DLIBURDF_BUILD_EXAMPLES=OFF \
+              -DLIBURDF_BUILD_SCRIPTS=ON \
+              -DLIBURDF_BUILD_TESTS=OFF
+
+    - name: Build
+      run: cmake --build ${{github.workspace}}/build --config ${{env.BUILD_TYPE}} --target urdf_main check_urdf
+
+    - name: Run Regression Tests
+      working-directory: ${{ github.workspace }}/build
+      run: ctest -C ${{ env.BUILD_TYPE }} --output-on-failure -R "^URDFRegressionTestSuite$"

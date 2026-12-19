@@ -19,7 +19,9 @@ int JointParser::parse(const tinyxml2::XMLElement* xml) {
     const char* axis_str = axis_xml->Attribute("xyz");
     if (axis_str) {
       double v[3];
-      str2array(axis_str, v);
+      if (!str2array(axis_str, v, (size_t)3)) {
+        return -1;
+      };
       p_->setAxis(v[0], v[1], v[2]);
     }
   }
@@ -98,7 +100,7 @@ int JointParser::parse(const tinyxml2::XMLElement* xml) {
     jl->setVelocity((*data)["velocity"]);
     jl->setUpper((*data)["upper"]);
     jl->setLower((*data)["lower"]);
-    p_->setLimits(jl);
+    p_->setLimits(std::move(jl));
   }
 
   const tinyxml2::XMLElement* dynamics_xml = xml->FirstChildElement("dynamics");

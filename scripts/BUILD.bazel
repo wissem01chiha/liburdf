@@ -4,8 +4,17 @@
 load("@rules_cc//cc:cc_binary.bzl", "cc_binary")
 
 cc_binary(
-    name = "urdf_parse",
-    srcs = ["src/urdf_parse.cc"],
+    name = "urdf",
+    srcs = ["src/urdf.cc"],
+    deps = [
+        "//:urdf",
+        "//:cxxopts"
+    ],
+)
+
+cc_binary(
+    name = "check_urdf",
+    srcs = ["src/check_urdf.cc"],
     deps = [
         "//:urdf",
         "//:cxxopts"

@@ -2,6 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 load("@rules_cc//cc:cc_library.bzl", "cc_library")
+load("@rules_cc//cc:cc_shared_library.bzl", "cc_shared_library")
 
 cc_library(
     name = "cxxopts",
@@ -22,6 +23,13 @@ cc_library(
     srcs = glob(["third_party/loguru/*.cpp"]),
     hdrs = glob(["third_party/loguru/*.hpp"]),
     visibility = ["//visibility:public"],
+)
+
+cc_shared_library(
+    name="urdf_shared",
+    deps = [
+        ":urdf"
+    ]
 )
 
 cc_library(
@@ -48,7 +56,6 @@ cc_library(
     ],
     visibility = ["//visibility:public"],
 )
-
 
 cc_library(
     name = "pybind11",

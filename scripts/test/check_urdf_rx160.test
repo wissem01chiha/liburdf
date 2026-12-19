@@ -1,0 +1,11 @@
+program check_urdf
+return 0
+arguments --file rx160.urdf
+file rx160.urdf rx160.urdf
+stderr
+| XML Version detected: 1.0
+| Parsing Model links ...
+| Parsing Model joints ...
+| Model parsed successfully
+| Model parsed successfully: rx160.urdf
+end-of-inline-data
