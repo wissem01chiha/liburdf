@@ -10,9 +10,11 @@
  * @brief Constructs an array of double values from a space-separated string.
  * @param str_ The input string containing space-separated numeric values.
  * @param arr Pointer to the output array where values will be stored.
+ * @param count number of elements to be parsed by the function
  * @example "1.0 2.3 1.1" -> [1.0, 2.3, 1.1]
+ * @return bool if conversion is sucessfull and false otherwise
  */
-void str2array(const char* str_, double* arr);
+bool str2array(const char* str, double* arr, size_t count);
 
 /**
  * @brief Converts a string to a double value in a locale-safe manner.

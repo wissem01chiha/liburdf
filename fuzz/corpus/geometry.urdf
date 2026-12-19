@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<robot name="test">
+    <link name="base">
+        <visual>
+            <geometry>
+                <box size="1 1 1"/>
+            </geometry>
+        </visual>
+    </link>
+</robot>

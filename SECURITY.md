@@ -7,8 +7,8 @@ should upgrade to the latest release to receive security fixes.
 
 | Version        | Supported          |
 | -------------- | ------------------ |
-| Latest release | :white_check_mark: |
-| Older releases | :x:                |
+| Latest release | Supported          |
+| Older releases | Not Supported      |
 
 ## Reporting a Vulnerability
 

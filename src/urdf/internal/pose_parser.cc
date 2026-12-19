@@ -39,13 +39,17 @@ int PoseParser::parse(const tinyxml2::XMLElement* xml) {
 
   if (xyz_str) {
     double v[3];
-    str2array(xyz_str, v);
+    if (!str2array(xyz_str, v, (size_t)3)) {
+      return -1;
+    };
     p_->setPosition(v[0], v[1], v[2]);
   }
 
   if (rpy_str) {
     double r[3];
-    str2array(rpy_str, r);
+    if (!str2array(rpy_str, r, (size_t)3)) {
+      return -1;
+    };
     p_->setRotation(r[0], r[1], r[2]);
   }
   return 0;

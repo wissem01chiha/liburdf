@@ -7,6 +7,8 @@ if(POLICY CMP0091)
     cmake_policy(SET CMP0091 NEW)
 endif()
 
+set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded")
+
 project(urdf LANGUAGES C CXX)
 
 set(PROJECT_DESCRIPTION  "URDF file I/O library")
@@ -22,6 +24,7 @@ option(LIBURDF_BUILD_SHARED   "Build shared library" OFF)
 option(LIBURDF_BUILD_TESTS    "Enable building tests" ON)
 option(LIBURDF_BUILD_SCRIPTS  "Enable building scripts" ON)
 option(LIBURDF_BUILD_REGRESS_TESTS "Enable building regression tests" OFF)
+option(LIBURDF_BUILD_FUZZ_TESTS    "Enable building tests" OFF)
 option(LIBURDF_BUILD_EXAMPLES "Enable building examples" ON)
 option(LIBURDF_BUILD_PYTHON3  "Enable building Python3 binaries" OFF)
 option(LIBURDF_BUILD_LUA      "Enable building Lua binaries" ON)
@@ -74,6 +77,10 @@ endif()
 
 if(LIBURDF_BUILD_SCRIPTS)
     add_subdirectory(scripts)
+endif()
+
+if(LIBURDF_BUILD_FUZZ_TESTS)
+    add_subdirectory(fuzz)
 endif()
 
 include(Install)

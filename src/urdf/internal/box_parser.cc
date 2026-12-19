@@ -15,7 +15,9 @@ int BoxParser::parse(const tinyxml2::XMLElement* xml) {
   const char* size_str = xml->Attribute("size");
   if (size_str) {
     double v[3];
-    str2array(size_str, v);
+    if (!str2array(size_str, v, (size_t)3)) {
+      return -1;
+    };
     p_ = std::make_shared<Box>(v[0], v[1], v[2]);
   }
   return 0;
