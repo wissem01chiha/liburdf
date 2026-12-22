@@ -73,7 +73,7 @@ void Visual::setMaterialName(const std::string& name) {
 
 void Visual::setGeometry(std::shared_ptr<GeometryBase> geo) {
   if (geo) {
-    this->geometry = geo;
+    this->geometry = std::move(geo);
   }
 }
 

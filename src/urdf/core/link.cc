@@ -147,6 +147,6 @@ void Link::setCollisionOrigin(std::shared_ptr<Pose> o) {
     if (collisions.empty()) {
       addCollision(std::make_shared<Collision>());
     }
-    collisions.front()->setOrigin(o);
+    collisions.front()->setOrigin(std::move(o));
   }
 };

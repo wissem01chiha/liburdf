@@ -113,7 +113,7 @@ int JointParser::parse(const tinyxml2::XMLElement* xml) {
     jd->setDamping((*data)["damping"]);
     jd->setFriction((*data)["friction"]);
     jd->setInertia((*data)["inertia"]);
-    p_->setDynamics(jd);
+    p_->setDynamics(std::move(jd));
   }
   const tinyxml2::XMLElement* mimic_xml = xml->FirstChildElement("mimic");
   if (mimic_xml) {
@@ -130,7 +130,7 @@ int JointParser::parse(const tinyxml2::XMLElement* xml) {
     if (smp) return smp;
     const auto data_str = str_mimic_parser.get();
     jm->setName((*data_str)["joint"]);
-    p_->setMimic(jm);
+    p_->setMimic(std::move(jm));
   }
 
   const tinyxml2::XMLElement* safety_xml =
@@ -145,7 +145,7 @@ int JointParser::parse(const tinyxml2::XMLElement* xml) {
     js->setSoftLowerLimit((*data)["soft_lower_limit"]);
     js->setKPosition((*data)["k_position"]);
     js->setKVelocity((*data)["k_velocity"]);
-    p_->setSafety(js);
+    p_->setSafety(std::move(js));
   }
   return 0;
 }

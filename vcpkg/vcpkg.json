@@ -1,9 +1,9 @@
 {
   "name": "liburdf",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "homepage": "https://github.com/wissem01chiha/liburdf",
   "license": "MIT",
-  "description": "URDF File I/O Library",
+  "description": "urdf file i/o library",
   "dependencies": [
     {
       "name": "vcpkg-cmake",

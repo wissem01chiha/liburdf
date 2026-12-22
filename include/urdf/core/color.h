@@ -11,9 +11,9 @@ class Color final : public PropertyBase {
   Color();
   Color& operator=(const Color& rhs);
   Color(const double& r_, const double& g_, const double& b_, const double& a_);
-  Color(const double* rgba);
-  Color(const std::string& vector_str);
-  Color(const Type type_);
+  explicit Color(const double* rgba);
+  explicit Color(const std::string& vector_str);
+  explicit Color(const Type type_);
   bool isA(const char* name) const override;
   void clear() override;
   std::string toString() const override;

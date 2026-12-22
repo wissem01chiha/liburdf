@@ -66,7 +66,7 @@ void Model::setLink(std::vector<std::shared_ptr<Link>> link) {
 
 void Model::setJoint(std::vector<std::shared_ptr<Joint>> joint) {
   if (!joint.empty()) {
-    joints = joint;
+    joints = std::move(joint);
   }
 }
 

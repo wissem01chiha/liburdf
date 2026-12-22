@@ -84,7 +84,7 @@ double Camera::getUpdateRate() const { return update_rate; }
 
 void Camera::setOrigin(std::shared_ptr<Pose> o) {
   if (o) {
-    origin = o;
+    origin = std::move(o);
   }
 }
 

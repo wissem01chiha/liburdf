@@ -14,8 +14,8 @@ class ObjectBase {
   virtual void clear() = 0;
 
  protected:
-  ObjectBase() {}
-  virtual ~ObjectBase() {}
+  ObjectBase() = default;
+  virtual ~ObjectBase() = default;
   virtual ObjectBase* getPointer() { return this; }
 };
 #endif  // INCLUDE_URDF_COMMON_OBJECT_BASE_H_
