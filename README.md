@@ -11,6 +11,7 @@
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/7d15d9ad72f94c8883b5ea6dd9d40177)](https://app.codacy.com/gh/wissem01chiha/liburdf/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
 ![GitHub License](https://img.shields.io/github/license/wissem01chiha/liburdf)
 ![GitHub last commit](https://img.shields.io/github/last-commit/wissem01chiha/liburdf)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Fwissem01chiha%2Fliburdf.svg?type=shield&issueType=security)](https://app.fossa.com/projects/git%2Bgithub.com%2Fwissem01chiha%2Fliburdf?ref=badge_shield&issueType=security)
 
 
 liburdf is a modern, opensource, cross‑platform C++17 library for reading and writing [urdf](https://industrial-training-master.readthedocs.io/en/melodic/_source/session3/Intro-to-URDF.html) model files. It is designed to be lightweight, dependency‑free, and available with multiple language bindings.
